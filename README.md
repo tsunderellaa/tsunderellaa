@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+my [osu! profile](https://osu.ppy.sh/users/25604453)
 <!--
 **tsunderellaa/tsunderellaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
